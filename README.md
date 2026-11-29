@@ -131,6 +131,12 @@ idf.py flash
 idf.py -p /dev/ttyUSB0 flash
 ```
 
+On MacOS, look for the port with:
+
+```bash
+ls /dev/cu.*
+```
+
 ### Common Flash Issues
 
 **"Failed to connect":**
