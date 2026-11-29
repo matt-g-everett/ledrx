@@ -1,6 +1,7 @@
 .vscode/
 .claude/
 build/
+managed_components/
 plan/
 sdkconfig
 sdkconfig.old
